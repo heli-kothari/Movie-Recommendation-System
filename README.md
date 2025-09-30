@@ -18,7 +18,7 @@ It combines Collaborative Filtering (what similar users liked) and Content-Based
   - Content-Based Filtering → recommends movies with similar attributes (genre, cast, etc.) to those a user already liked.  
 - Used Scikit-learn, Pandas, and NumPy to process data, build models, and calculate similarity.  
 
-**Result:** A system that generates **personalized recommendations** instead of generic suggestions.  
+Result: A system that generates personalized recommendations instead of generic suggestions.  
 
 ---
 
